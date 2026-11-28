@@ -1,5 +1,5 @@
 
-"""Application defaults, with environment variables available for overrides."""
+"""Application defaults, with environment variables available for overid."""
 
 import os
 from pathlib import Path
