@@ -1,0 +1,4 @@
+Evaluate answers using the recorded expected answer and source excerpts.
+Retain the answer, source references, and a concise failure reason for every case.
+Do not use a model's self-reported quality score as the sole evaluation evidence.
+Return structured evidence for correctness, relevance, and grounding.

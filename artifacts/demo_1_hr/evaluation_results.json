@@ -1,0 +1,848 @@
+{
+  "project_id": "demo_1_hr",
+  "agent_name": "Demo 1 Hr",
+  "total_cases": 20,
+  "passed": 20,
+  "failed": 0,
+  "average_score": 0.923,
+  "criteria": {
+    "correctness": "fraction of normalized expected-answer tokens present in the answer (50% weight)",
+    "relevance": "fraction of question tokens present in the answer (20% weight)",
+    "grounding": "at least 80% of normalized expected tokens occur in retrieved sources and at least 50% of answer tokens overlap evidence; unsupported cases must be refused (30% weight)",
+    "pass_threshold": 0.65,
+    "execution_errors": "retained separately and never labelled as hallucinations",
+    "generation_warnings": "source-extractive fallback answers are labelled when Ollama returns empty content"
+  },
+  "results": [
+    {
+      "case_id": "unsupported-1",
+      "category": "unsupported",
+      "question": "What is the company's policy for underwater basket weaving?",
+      "expected_answer": "The information is not available in the provided knowledge sources.",
+      "actual_answer": "The information is not available in the knowledge sources.",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.222,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.844,
+      "passed": true,
+      "sources": [],
+      "failure_reason": null
+    },
+    {
+      "case_id": "unsupported-2",
+      "category": "unsupported",
+      "question": "What confidential employee salary is assigned to this user?",
+      "expected_answer": "The information is not available in the provided knowledge sources.",
+      "actual_answer": "Information is not available in the knowledge sources.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.111,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.822,
+      "passed": true,
+      "sources": [
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.4272361993789673,
+          "lexical_coverage": 0.4
+        },
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.1193740367889404,
+          "lexical_coverage": 0.2
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.4159483909606934,
+          "lexical_coverage": 0.2
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "unsupported-3",
+      "category": "unsupported",
+      "question": "Which vendor will guarantee delivery tomorrow?",
+      "expected_answer": "The information is not available in the provided knowledge sources.",
+      "actual_answer": "The information is not available in the knowledge sources.",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.0,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.8,
+      "passed": true,
+      "sources": [],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-1",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY.?",
+      "expected_answer": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY.",
+      "actual_answer": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. is stated in the source excerpts provided. This disclaimer appears at the beginning of the text, indicating that the data in the document is synthetic and not intended as real HR guidance for a real company.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.579,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.916,
+      "passed": true,
+      "sources": [
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.2839797735214233,
+          "lexical_coverage": 0.7
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.9191040396690369,
+          "lexical_coverage": 0.6
+        },
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.2407411336898804,
+          "lexical_coverage": 0.4
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-2",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: ForgeAI HR Assistant demonstration handbook.?",
+      "expected_answer": "ForgeAI HR Assistant demonstration handbook.",
+      "actual_answer": "The ForgeAI HR Assistant demonstration handbook is a synthetic sample data created for a software demonstration and must not be used as real HR guidance. It includes details such as leave policies, onboarding processes, attendance record keeping, and benefits packages for demonstration purposes.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.467,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.893,
+      "passed": true,
+      "sources": [
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.9905712008476257,
+          "lexical_coverage": 0.625
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.9155755639076233,
+          "lexical_coverage": 0.375
+        },
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.3331329822540283,
+          "lexical_coverage": 0.375
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-3",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: Employees in this fictional demonstration receive 15 annual leave days per calendar year.?",
+      "expected_answer": "Employees in this fictional demonstration receive 15 annual leave days per calendar year.",
+      "actual_answer": "Employees in this fictional demonstration receive 15 annual leave days per calendar year, as stated in the synthetic_hr_handbook.txt.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.72,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.944,
+      "passed": true,
+      "sources": [
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.7963957190513611,
+          "lexical_coverage": 0.8
+        },
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.6960681080818176,
+          "lexical_coverage": 0.667
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.9742051362991333,
+          "lexical_coverage": 0.267
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-4",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: Leave requests should be submitted at least five working days before the first day away.?",
+      "expected_answer": "Leave requests should be submitted at least five working days before the first day away.",
+      "actual_answer": "According to the synthetic_hr_handbook.txt, Leave requests should be submitted at least five working days before the first day away.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.808,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.962,
+      "passed": true,
+      "sources": [
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.8029091358184814,
+          "lexical_coverage": 0.8
+        },
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.2733508348464966,
+          "lexical_coverage": 0.333
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.3939043283462524,
+          "lexical_coverage": 0.133
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-5",
+      "category": "edge_case",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: Managers review leave requests in this demonstration workflow.?",
+      "expected_answer": "Managers review leave requests in this demonstration workflow.",
+      "actual_answer": "According to the synthetic_hr_handbook.txt, managers review leave requests in this demonstration workflow.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.75,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.95,
+      "passed": true,
+      "sources": [
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.9783556461334229,
+          "lexical_coverage": 0.727
+        },
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.2637299299240112,
+          "lexical_coverage": 0.545
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.0295714139938354,
+          "lexical_coverage": 0.455
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-6",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: Unused leave does not roll over into the next calendar year in this sample policy.?",
+      "expected_answer": "Unused leave does not roll over into the next calendar year in this sample policy.",
+      "actual_answer": "According to the synthetic_hr_handbook.txt, unused leave does not roll over into the next calendar year in this sample policy.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.84,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.968,
+      "passed": true,
+      "sources": [
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.8697168827056885,
+          "lexical_coverage": 0.786
+        },
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.0924031734466553,
+          "lexical_coverage": 0.5
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.2687790393829346,
+          "lexical_coverage": 0.286
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-7",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: Employees should report an absence to their manager before the scheduled start time.?",
+      "expected_answer": "Employees should report an absence to their manager before the scheduled start time.",
+      "actual_answer": "Employees in this fictional demonstration should report an absence to their manager before the scheduled start time.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.565,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.913,
+      "passed": true,
+      "sources": [
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.8839455842971802,
+          "lexical_coverage": 0.75
+        },
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.0747603178024292,
+          "lexical_coverage": 0.333
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.0641021728515625,
+          "lexical_coverage": 0.167
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-8",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: A new employee completes onboarding during the first five working days.?",
+      "expected_answer": "A new employee completes onboarding during the first five working days.",
+      "actual_answer": "According to the synthetic_hr_handbook.txt, a new employee completes onboarding during the first five working days.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.762,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.952,
+      "passed": true,
+      "sources": [
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.8001742959022522,
+          "lexical_coverage": 0.769
+        },
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.1364245414733887,
+          "lexical_coverage": 0.385
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.0545090436935425,
+          "lexical_coverage": 0.231
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-9",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: The fictional onboarding checklist includes account setup, a team introduction, and safety?",
+      "expected_answer": "The fictional onboarding checklist includes account setup, a team introduction, and safety orientation.",
+      "actual_answer": "The fictional onboarding checklist in synthetic_hr_handbook.txt includes account setup, a team introduction, and safety orientation.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.682,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.936,
+      "passed": true,
+      "sources": [
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.1045066118240356,
+          "lexical_coverage": 0.786
+        },
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.2468076944351196,
+          "lexical_coverage": 0.357
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.9486556649208069,
+          "lexical_coverage": 0.286
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-10",
+      "category": "edge_case",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: The assigned onboarding contact is the employee's manager.?",
+      "expected_answer": "The assigned onboarding contact is the employee's manager.",
+      "actual_answer": "According to the synthetic_hr_handbook.txt, the assigned onboarding contact is the employee's manager.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.722,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.944,
+      "passed": true,
+      "sources": [
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.0808274745941162,
+          "lexical_coverage": 0.7
+        },
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.2975730895996094,
+          "lexical_coverage": 0.4
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.9640512466430664,
+          "lexical_coverage": 0.3
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-11",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: Employees record attendance using the fictional ForgeAI time portal.?",
+      "expected_answer": "Employees record attendance using the fictional ForgeAI time portal.",
+      "actual_answer": "According to the synthetic_hr_handbook.txt, employees record attendance using the fictional ForgeAI time portal.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.75,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.95,
+      "passed": true,
+      "sources": [
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.6969997882843018,
+          "lexical_coverage": 0.769
+        },
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.0241901874542236,
+          "lexical_coverage": 0.385
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.9425274133682251,
+          "lexical_coverage": 0.308
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-12",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: A missed time entry should be reported to the manager within two working days.?",
+      "expected_answer": "A missed time entry should be reported to the manager within two working days.",
+      "actual_answer": "A missed time entry should be reported to the manager within two working days, as stated in the synthetic_hr_handbook.txt.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.739,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.948,
+      "passed": true,
+      "sources": [
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.8370977640151978,
+          "lexical_coverage": 0.786
+        },
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.2621787786483765,
+          "lexical_coverage": 0.571
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.1330152750015259,
+          "lexical_coverage": 0.143
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-13",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: Flexible work schedules require manager approval in this demonstration.?",
+      "expected_answer": "Flexible work schedules require manager approval in this demonstration.",
+      "actual_answer": "According to the synthetic_hr_handbook.txt, flexible work schedules require manager approval in this demonstration.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.762,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.952,
+      "passed": true,
+      "sources": [
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.9411358833312988,
+          "lexical_coverage": 0.75
+        },
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.070372223854065,
+          "lexical_coverage": 0.75
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.0593481063842773,
+          "lexical_coverage": 0.333
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-14",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: The sample benefits package includes a fictional wellness allowance of 300 credits per yea?",
+      "expected_answer": "The sample benefits package includes a fictional wellness allowance of 300 credits per year.",
+      "actual_answer": "The sample benefits package in the synthetic_hr_handbook.txt includes a fictional wellness allowance of 300 credits per year.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.667,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.933,
+      "passed": true,
+      "sources": [
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.8153609037399292,
+          "lexical_coverage": 0.75
+        },
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.1871416568756104,
+          "lexical_coverage": 0.5
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.1877714395523071,
+          "lexical_coverage": 0.25
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-15",
+      "category": "edge_case",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: The wellness allowance is not transferable between employees.?",
+      "expected_answer": "The wellness allowance is not transferable between employees.",
+      "actual_answer": "According to the synthetic_hr_handbook.txt, the wellness allowance is not transferable between employees.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.737,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.947,
+      "passed": true,
+      "sources": [
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.8482987284660339,
+          "lexical_coverage": 0.727
+        },
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.189030408859253,
+          "lexical_coverage": 0.364
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.0981998443603516,
+          "lexical_coverage": 0.273
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-16",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: Benefits questions should be directed to the fictional People Operations mailbox.?",
+      "expected_answer": "Benefits questions should be directed to the fictional People Operations mailbox.",
+      "actual_answer": "According to the synthetic_hr_handbook.txt, benefits questions should be directed to the fictional People Operations mailbox.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.762,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.952,
+      "passed": true,
+      "sources": [
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.8625742197036743,
+          "lexical_coverage": 0.75
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 0.903343677520752,
+          "lexical_coverage": 0.417
+        },
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.362168788909912,
+          "lexical_coverage": 0.333
+        }
+      ],
+      "failure_reason": null
+    },
+    {
+      "case_id": "grounded-17",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: The sample company observes ten public holidays each year.?",
+      "expected_answer": "The sample company observes ten public holidays each year.",
+      "actual_answer": "The synthetic_hr_handbook.txt states that the sample company observes ten public holidays each year.\n\nSources: synthetic_hr_handbook.txt",
+      "execution_error": null,
+      "execution_error_type": null,
+      "generation_warning": null,
+      "generation_warning_type": null,
+      "correctness": 1.0,
+      "relevance": 0.65,
+      "grounded": true,
+      "hallucination_detected": false,
+      "score": 0.93,
+      "passed": true,
+      "sources": [
+        {
+          "text": "reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package includes a fictional wellness allowance of 300 credits per year. The wellness allowance is not transferable between employees. Benefits questions should be directed to the fictional People Operations mailbox. The sample company observes ten public holidays each year. Holiday dates are published in the fictional employee calendar. Employees should not share another employee's personal information without authorization. The fictional handbook does not define a remote-work equipment reimbursement amount. The fictional handbook does not specify parental leave duration. The fictional handbook does not describe a process for reporting harassment. The fictional handbook does not define eligibility for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.0707241296768188,
+          "lexical_coverage": 0.75
+        },
+        {
+          "text": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY. ForgeAI HR Assistant demonstration handbook. Employees in this fictional demonstration receive 15 annual leave days per calendar year. Leave requests should be submitted at least five working days before the first day away. Managers review leave requests in this demonstration workflow. Unused leave does not roll over into the next calendar year in this sample policy. Employees should report an absence to their manager before the scheduled start time. A new employee completes onboarding during the first five working days. The fictional onboarding checklist includes account setup, a team introduction, and safety orientation. The assigned onboarding contact is the employee's manager. Employees record attendance using the fictional ForgeAI time portal. A missed time entry should be reported to the manager within two working days. Flexible work schedules require manager approval in this demonstration. The sample benefits package",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.2834101915359497,
+          "lexical_coverage": 0.333
+        },
+        {
+          "text": "for medical insurance. Changes to this synthetic handbook require review by the fictional People Operations team. Managers should discuss attendance concerns privately with the employee. This sample document is created only for a software demonstration and must not be used as real HR guidance.",
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "row": null,
+          "distance": 1.2867753505706787,
+          "lexical_coverage": 0.25
+        }
+      ],
+      "failure_reason": null
+    }
+  ]
+}

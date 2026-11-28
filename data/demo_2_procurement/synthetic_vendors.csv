@@ -1,0 +1,4 @@
+vendor_id,vendor_name,category,status,synthetic_note
+V-001,Northwind Demo Supplies,Office supplies,Approved,Fictional vendor for ForgeAI demonstration only
+V-002,Contoso Sample Logistics,Delivery,Approved,Fictional vendor for ForgeAI demonstration only
+V-003,Fabrikam Mock Equipment,Equipment,Pending review,Fictional vendor for ForgeAI demonstration only

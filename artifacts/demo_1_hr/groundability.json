@@ -1,0 +1,31 @@
+{
+  "project_id": "demo_1_hr",
+  "checks": [
+    {
+      "requirement": "Create an HR Assistant for employees of an organization",
+      "status": "supported",
+      "matched_terms": [
+        "assistant",
+        "employees"
+      ],
+      "overlap_ratio": 0.5,
+      "evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "excerpt": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY.\r\n\r\nForgeAI HR Assistant demonstration handbook.\r\n\r\nEmployees in this fictional demonstration receive 15 annual leave days per calendar year.\r\nLeave requests should be submitted at least five working days before the first day away.\r\nManagers review leave requests in this demonstration workflow.\r\nUnused leave does not roll over into the next calendar year in this sample policy.\r\nEmployees should report an absence to their manager before the s"
+        }
+      ]
+    }
+  ],
+  "unsupported_requirements": [],
+  "requirements_needing_review": [],
+  "missing_information": [],
+  "assumptions": [
+    "The system will have access to a library of uploaded HR documents",
+    "Employees will provide clear and relevant queries",
+    "There will be a process for protecting confidential employee information"
+  ],
+  "source_count": 1,
+  "disclaimer": "Term overlap is a screening aid, not proof of policy support. Review cited excerpts before approving requirements."
+}

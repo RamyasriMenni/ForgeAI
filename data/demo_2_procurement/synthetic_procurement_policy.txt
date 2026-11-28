@@ -1,0 +1,29 @@
+SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY.
+
+ForgeAI Procurement Assistant demonstration policy.
+
+A purchase request must include a business purpose and an estimated cost.
+Purchase orders above 5000 fictional credits require department manager approval.
+Purchase orders above 20000 fictional credits also require finance approval.
+Employees should use an approved vendor when one is available in the sample vendor register.
+A new vendor request must include a tax form and a primary contact.
+The fictional procurement team reviews complete new vendor requests within five working days.
+Purchase orders must be approved before an employee commits the fictional company to a purchase.
+Invoices should include the purchase order number, vendor name, invoice date, and total amount.
+The accounts team matches invoices to the purchase order and delivery record.
+An invoice with a mismatch is returned to the requester for clarification.
+The fictional standard payment term is 30 calendar days after a complete invoice is approved.
+Duplicate invoices are held for manual review.
+Employees must not split purchases to avoid an approval threshold.
+Emergency purchases require written approval from a department manager.
+The requester should attach the emergency justification to the purchase record.
+The sample policy does not state an expedited payment fee.
+The sample policy does not guarantee vendor delivery dates.
+The vendor register contains synthetic demonstration entries only.
+Vendor contact details in the register are fictional and must not be used to contact real suppliers.
+Procurement records are retained for seven fictional years in this demonstration.
+The procurement manager reviews exceptions to this sample policy.
+Requesters can ask procurement for help when the correct purchase category is unclear.
+A purchase order change must be approved before the changed goods or services are ordered.
+The sample policy does not identify a real tax rate.
+This sample document is created only for a software demonstration and must not be used as real procurement guidance.

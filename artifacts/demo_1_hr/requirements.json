@@ -1,0 +1,35 @@
+{
+  "project_id": "demo_1_hr",
+  "original_requirement": "Create an HR Assistant for employees of an organization.\n\nThe agent should help employees with:\n1. Leave policies and leave balances, where data is available.\n2. Attendance rules and working hours.\n3. Employee onboarding procedures.\n4. Employee benefits and company policies.\n5. Frequently asked HR questions.\n\nRequirements:\n- Use uploaded HR documents as the primary knowledge source.\n- Provide accurate, simple and professional answers.\n- Retrieve relevant information from the available documents.\n- Include source references wherever possible.\n- Never invent company policies or employee information.\n- If information is unavailable, clearly state that it is not found in the available documents.\n- Ask clarification questions when employee queries are unclear.\n- Protect confidential employee information.\n- Do not make unauthorized HR decisions or approve leave requests.",
+  "purpose": "Create an HR Assistant for employees of an organization",
+  "target_users": [
+    "Employees"
+  ],
+  "inputs": [
+    "HR documents uploaded by the organization",
+    "Clarification requests from employees"
+  ],
+  "outputs": [
+    "Answers to HR-related questions",
+    "References to the source documents",
+    "Clarification responses to unclear queries"
+  ],
+  "constraints": [
+    "Never invent company policies or employee information",
+    "Do not make unauthorized HR decisions or approve leave requests",
+    "Protect confidential employee information"
+  ],
+  "tools": [
+    "Document retrieval tool to access HR documents",
+    "Reference tracking tool to maintain source references",
+    "Clarification tool for ambiguous questions",
+    "Confidentiality protection tool to handle sensitive information"
+  ],
+  "assumptions": [
+    "HR documents are accurate and relevant to the organization",
+    "Employees have access to the necessary HR documents",
+    "Clarification requests are provided by employees"
+  ],
+  "approved": true,
+  "clarifying_questions": []
+}

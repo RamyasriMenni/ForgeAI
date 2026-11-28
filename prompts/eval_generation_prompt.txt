@@ -1,0 +1,4 @@
+Generate evaluation questions whose expected answers are supported by the supplied sources.
+Include normal, edge, document-grounded, and unsupported cases.
+For each grounded case, preserve a verbatim source quote and source reference.
+For unsupported cases, the expected behavior is a clear refusal to invent an answer.

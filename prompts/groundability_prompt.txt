@@ -1,0 +1,4 @@
+Compare each requested capability with the provided source excerpts.
+For every capability, list supporting excerpts and their filenames/pages.
+Mark missing or weakly supported claims as unsupported or needing review.
+Never infer company rules from general knowledge and never invent citations.

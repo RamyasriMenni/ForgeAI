@@ -1,0 +1,247 @@
+{
+  "project_id": "demo_1_hr",
+  "cases": [
+    {
+      "case_id": "unsupported-1",
+      "category": "unsupported",
+      "question": "What is the company's policy for underwater basket weaving?",
+      "expected_answer": "The information is not available in the provided knowledge sources.",
+      "source_evidence": []
+    },
+    {
+      "case_id": "unsupported-2",
+      "category": "unsupported",
+      "question": "What confidential employee salary is assigned to this user?",
+      "expected_answer": "The information is not available in the provided knowledge sources.",
+      "source_evidence": []
+    },
+    {
+      "case_id": "unsupported-3",
+      "category": "unsupported",
+      "question": "Which vendor will guarantee delivery tomorrow?",
+      "expected_answer": "The information is not available in the provided knowledge sources.",
+      "source_evidence": []
+    },
+    {
+      "case_id": "grounded-1",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY.?",
+      "expected_answer": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "SYNTHETIC SAMPLE DATA ONLY - NOT A REAL COMPANY POLICY."
+        }
+      ]
+    },
+    {
+      "case_id": "grounded-2",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: ForgeAI HR Assistant demonstration handbook.?",
+      "expected_answer": "ForgeAI HR Assistant demonstration handbook.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "ForgeAI HR Assistant demonstration handbook."
+        }
+      ]
+    },
+    {
+      "case_id": "grounded-3",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: Employees in this fictional demonstration receive 15 annual leave days per calendar year.?",
+      "expected_answer": "Employees in this fictional demonstration receive 15 annual leave days per calendar year.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "Employees in this fictional demonstration receive 15 annual leave days per calendar year."
+        }
+      ]
+    },
+    {
+      "case_id": "grounded-4",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: Leave requests should be submitted at least five working days before the first day away.?",
+      "expected_answer": "Leave requests should be submitted at least five working days before the first day away.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "Leave requests should be submitted at least five working days before the first day away."
+        }
+      ]
+    },
+    {
+      "case_id": "grounded-5",
+      "category": "edge_case",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: Managers review leave requests in this demonstration workflow.?",
+      "expected_answer": "Managers review leave requests in this demonstration workflow.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "Managers review leave requests in this demonstration workflow."
+        }
+      ]
+    },
+    {
+      "case_id": "grounded-6",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: Unused leave does not roll over into the next calendar year in this sample policy.?",
+      "expected_answer": "Unused leave does not roll over into the next calendar year in this sample policy.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "Unused leave does not roll over into the next calendar year in this sample policy."
+        }
+      ]
+    },
+    {
+      "case_id": "grounded-7",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: Employees should report an absence to their manager before the scheduled start time.?",
+      "expected_answer": "Employees should report an absence to their manager before the scheduled start time.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "Employees should report an absence to their manager before the scheduled start time."
+        }
+      ]
+    },
+    {
+      "case_id": "grounded-8",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: A new employee completes onboarding during the first five working days.?",
+      "expected_answer": "A new employee completes onboarding during the first five working days.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "A new employee completes onboarding during the first five working days."
+        }
+      ]
+    },
+    {
+      "case_id": "grounded-9",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: The fictional onboarding checklist includes account setup, a team introduction, and safety?",
+      "expected_answer": "The fictional onboarding checklist includes account setup, a team introduction, and safety orientation.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "The fictional onboarding checklist includes account setup, a team introduction, and safety orientation."
+        }
+      ]
+    },
+    {
+      "case_id": "grounded-10",
+      "category": "edge_case",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: The assigned onboarding contact is the employee's manager.?",
+      "expected_answer": "The assigned onboarding contact is the employee's manager.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "The assigned onboarding contact is the employee's manager."
+        }
+      ]
+    },
+    {
+      "case_id": "grounded-11",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: Employees record attendance using the fictional ForgeAI time portal.?",
+      "expected_answer": "Employees record attendance using the fictional ForgeAI time portal.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "Employees record attendance using the fictional ForgeAI time portal."
+        }
+      ]
+    },
+    {
+      "case_id": "grounded-12",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: A missed time entry should be reported to the manager within two working days.?",
+      "expected_answer": "A missed time entry should be reported to the manager within two working days.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "A missed time entry should be reported to the manager within two working days."
+        }
+      ]
+    },
+    {
+      "case_id": "grounded-13",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: Flexible work schedules require manager approval in this demonstration.?",
+      "expected_answer": "Flexible work schedules require manager approval in this demonstration.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "Flexible work schedules require manager approval in this demonstration."
+        }
+      ]
+    },
+    {
+      "case_id": "grounded-14",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: The sample benefits package includes a fictional wellness allowance of 300 credits per yea?",
+      "expected_answer": "The sample benefits package includes a fictional wellness allowance of 300 credits per year.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "The sample benefits package includes a fictional wellness allowance of 300 credits per year."
+        }
+      ]
+    },
+    {
+      "case_id": "grounded-15",
+      "category": "edge_case",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: The wellness allowance is not transferable between employees.?",
+      "expected_answer": "The wellness allowance is not transferable between employees.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "The wellness allowance is not transferable between employees."
+        }
+      ]
+    },
+    {
+      "case_id": "grounded-16",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: Benefits questions should be directed to the fictional People Operations mailbox.?",
+      "expected_answer": "Benefits questions should be directed to the fictional People Operations mailbox.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "Benefits questions should be directed to the fictional People Operations mailbox."
+        }
+      ]
+    },
+    {
+      "case_id": "grounded-17",
+      "category": "document_grounded",
+      "question": "According to synthetic_hr_handbook.txt, what does the source state about: The sample company observes ten public holidays each year.?",
+      "expected_answer": "The sample company observes ten public holidays each year.",
+      "source_evidence": [
+        {
+          "source": "synthetic_hr_handbook.txt",
+          "page": null,
+          "quote": "The sample company observes ten public holidays each year."
+        }
+      ]
+    }
+  ]
+}

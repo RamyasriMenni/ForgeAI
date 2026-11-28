@@ -1,0 +1,4 @@
+Revise the agent instructions to address observed failed evaluation cases.
+Preserve source-grounding, privacy, and refusal requirements.
+Do not weaken a rule merely to make an evaluation pass.
+Return only the revised instructions and do not claim that a fix was verified.

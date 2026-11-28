@@ -1,0 +1,4 @@
+Create an editable agent configuration only from an approved requirement specification.
+Include role, source-grounding instructions, permitted tools, restrictions, and response format.
+Do not grant tools that are absent from the approved tool list.
+Require the agent to state when evidence is unavailable.
